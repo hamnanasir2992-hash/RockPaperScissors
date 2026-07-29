@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: #6c757d;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    background-color: #343a40;
+    color: #ced4da;
+    padding: 30px;
+}
+#images{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    align-items: center;
+    padding-top: 20px;
+    transition: all 0.3s ease;
+}
+.over:hover{
+    transform: scale(1.2);
+}
+#players{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 10px;
+    color: #212529;
+}
+#board{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+#status{
+    background-color: #343a40;
+    color: #ced4da;
+    width: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 600px){
+    #images{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 50px;
+        align-items: center;
+        padding-top: 20px;
+        transition: all 0.3s ease;
+    }
+    header{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        background-color: #343a40;
+        color: #ced4da;
+        padding: 15px;
+        font-size: small;
+    }
+    .img{
+        height: 100px;
+    }
+}
